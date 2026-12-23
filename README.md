@@ -14,6 +14,7 @@ FF14 log 本地复盘工具。本地解析，不上传。
 - 团辅检查：团辅交得齐不齐，爆发有没有打进窗口
 - 进步曲线、死亡回放、分享图（发群里复盘用）
 - 全职业复盘项目，本地 log 与链接分析同一套口径
+- 修复和完善 xivanalysis 网站里不合理的条目，例如将 BOSS 跟小怪 DOT 的覆盖时间加权平均，修复网站里 DOT 覆盖率过低的问题
 
 同时支持粘贴 FF Logs 链接分析。
 
@@ -28,7 +29,7 @@ Windows 安装时 SmartScreen 提示点「仍要运行」。免费，无广告�
 
 ## 反馈
 
-问题和建议走 [Issues](https://github.com/TylerCarti/feifei-chujing/issues)，附上职业、副本和出问题的场次更容易定位。不要在 Issue 里贴含真实玩家 ID 的截图。
+问题和建议走 [Issues](https://github.com/TylerCarti/feifei-chujing/issues)，附上职业、副本和出问题的场次更容易定位。不要在 Issue 里贴真实玩家 ID 的截图。
 
 最后说一句：不推荐用这个软件的数据去挂人。复盘是为了固定队一起进步，不是为了审判谁。
 
