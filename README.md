@@ -21,7 +21,7 @@ FF14 log 本地复盘工具。本地解析，不上传。
 
 到 [Releases](https://github.com/TylerCarti/feifei-chujing/releases) 下载最新版：
 
-- 第一次装：下载完整安装包 `狒狒出警-Setup-x.x.x.exe`
+- 第一次装：下载完整安装包 `fei-fei-chu-jing-setup-x.x.x.exe`
 - 已装旧版：下载补丁包，手动选现有安装文件夹即可升级，历史记录保留；软件内也会提示更新
 
 Windows 安装时 SmartScreen 提示点「仍要运行」。免费，无广告，数据全在本地。
